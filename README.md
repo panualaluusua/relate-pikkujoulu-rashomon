@@ -80,6 +80,16 @@ node tools/export-graph.mjs
 
 The script loads the graph into Relate, checks that all five multi-hop questions return an answer, and writes the files.
 
+## How it uses Relate
+
+**Mode: in memory.** The page creates `new RelateDb()` with `:memory:` storage inside the browser via `@relate/relate-wasm`,
+and loads the party on every visit by running the Cypher statements in `data.js` (the same statements are saved in
+[`graph/pikkujoulut.en.cypher`](graph/pikkujoulut.en.cypher)).
+
+**Why:** everything stays on the user's machine with zero network requests and no server to run, which fits data that must
+not leave the device. The saved store in [`graph/`](graph/) (Cypher script + JSON dump) is what judges can inspect or reload
+into any Relate.
+
 ## Relate capabilities used
 
 - **`@relate/relate-wasm` 1.4.0** in the browser: `init()`, `new RelateDb()` with `:memory:` storage, `db.execute(cypher, params)`.
