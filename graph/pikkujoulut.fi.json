@@ -1,0 +1,1296 @@
+{
+ "nodes": [
+  {
+   "id": 0,
+   "labels": [
+    "Person"
+   ],
+   "properties": {
+    "icon": "👩‍💼",
+    "key": "Tuula",
+    "name": "Tuula",
+    "role": "toimitusjohtaja"
+   }
+  },
+  {
+   "id": 1,
+   "labels": [
+    "Person"
+   ],
+   "properties": {
+    "icon": "🕺",
+    "key": "Make",
+    "name": "Make",
+    "role": "myyntijohtaja"
+   }
+  },
+  {
+   "id": 2,
+   "labels": [
+    "Person"
+   ],
+   "properties": {
+    "icon": "📊",
+    "key": "Riikka",
+    "name": "Riikka",
+    "role": "talouspäällikkö"
+   }
+  },
+  {
+   "id": 3,
+   "labels": [
+    "Person"
+   ],
+   "properties": {
+    "icon": "🧑‍🎓",
+    "key": "Jere",
+    "name": "Jere",
+    "role": "harjoittelija"
+   }
+  },
+  {
+   "id": 4,
+   "labels": [
+    "Person"
+   ],
+   "properties": {
+    "icon": "🙋‍♀️",
+    "key": "Sanna",
+    "name": "Sanna",
+    "role": "HR"
+   }
+  },
+  {
+   "id": 5,
+   "labels": [
+    "Person"
+   ],
+   "properties": {
+    "icon": "🛠️",
+    "key": "Pekka",
+    "name": "Pekka",
+    "role": "IT-tuki"
+   }
+  },
+  {
+   "id": 6,
+   "labels": [
+    "Person"
+   ],
+   "properties": {
+    "icon": "📣",
+    "key": "Lotta",
+    "name": "Lotta",
+    "role": "markkinointi"
+   }
+  },
+  {
+   "id": 7,
+   "labels": [
+    "Person"
+   ],
+   "properties": {
+    "icon": "👨‍💻",
+    "key": "Onni",
+    "name": "Onni",
+    "role": "koodari"
+   }
+  },
+  {
+   "id": 8,
+   "labels": [
+    "Place"
+   ],
+   "properties": {
+    "icon": "🍽️",
+    "key": "restaurant",
+    "kind": "party",
+    "name": "Ravintola Poro & Pippuri"
+   }
+  },
+  {
+   "id": 9,
+   "labels": [
+    "Place"
+   ],
+   "properties": {
+    "icon": "🧥",
+    "key": "cloakroom",
+    "kind": "party",
+    "name": "Poro & Pippurin narikka"
+   }
+  },
+  {
+   "id": 10,
+   "labels": [
+    "Place"
+   ],
+   "properties": {
+    "icon": "🎤",
+    "key": "karaoke",
+    "kind": "afterparty",
+    "name": "Karaokebaari Laulava Lohi"
+   }
+  },
+  {
+   "id": 11,
+   "labels": [
+    "Place"
+   ],
+   "properties": {
+    "icon": "🎙️",
+    "key": "micstand",
+    "kind": "afterparty",
+    "name": "Lohen mikkiteline"
+   }
+  },
+  {
+   "id": 12,
+   "labels": [
+    "Place"
+   ],
+   "properties": {
+    "icon": "📦",
+    "key": "lostfound",
+    "kind": "afterparty",
+    "name": "Lohen löytötavaralaatikko"
+   }
+  },
+  {
+   "id": 13,
+   "labels": [
+    "Place"
+   ],
+   "properties": {
+    "icon": "🌭",
+    "key": "kiosk",
+    "kind": "afterparty",
+    "name": "Nakkikioski Yön Kuningas"
+   }
+  },
+  {
+   "id": 14,
+   "labels": [
+    "Place"
+   ],
+   "properties": {
+    "icon": "🏢",
+    "key": "office",
+    "kind": "afterparty",
+    "name": "Fiktio Oy:n toimisto"
+   }
+  },
+  {
+   "id": 15,
+   "labels": [
+    "Place"
+   ],
+   "properties": {
+    "icon": "🧖",
+    "key": "sauna",
+    "kind": "afterparty",
+    "name": "Toimiston sauna"
+   }
+  },
+  {
+   "id": 16,
+   "labels": [
+    "Item"
+   ],
+   "properties": {
+    "icon": "🧣",
+    "key": "scarf",
+    "name": "TJ:n punainen villahuivi",
+    "owner": "Tuula"
+   }
+  },
+  {
+   "id": 17,
+   "labels": [
+    "Item"
+   ],
+   "properties": {
+    "icon": "🧥",
+    "key": "coat",
+    "name": "Maken musta toppatakki",
+    "owner": "Make"
+   }
+  },
+  {
+   "id": 18,
+   "labels": [
+    "Item"
+   ],
+   "properties": {
+    "icon": "📱",
+    "key": "phone",
+    "name": "Maken työpuhelin",
+    "owner": "Make"
+   }
+  },
+  {
+   "id": 19,
+   "labels": [
+    "Evidence"
+   ],
+   "properties": {
+    "id": "E1",
+    "kind": "coat_tag",
+    "label": "narikkalappu",
+    "t": "2026-11-27T18:05:00Z",
+    "text": "Narikkalappu #47: takki ja punainen huivi."
+   }
+  },
+  {
+   "id": 20,
+   "labels": [
+    "Evidence"
+   ],
+   "properties": {
+    "id": "E2",
+    "kind": "sighting",
+    "label": "havainto",
+    "t": "2026-11-27T21:40:00Z",
+    "text": "Narikkatyöntekijä: pitkä mies sanoi 'TJ käski hakea' ja vei lapulla #47 punaisen huivin."
+   }
+  },
+  {
+   "id": 21,
+   "labels": [
+    "Evidence"
+   ],
+   "properties": {
+    "id": "E11",
+    "kind": "photo",
+    "label": "kuva",
+    "t": "2026-11-27T22:30:00Z",
+    "text": "Jälkiruoka. Tuulalla ei ole enää huivia."
+   }
+  },
+  {
+   "id": 22,
+   "labels": [
+    "Evidence"
+   ],
+   "properties": {
+    "id": "E10",
+    "kind": "taxi",
+    "label": "taksikuitti",
+    "t": "2026-11-27T23:05:00Z",
+    "text": "Taksi Poro & Pippurilta kotiin klo 23.05."
+   }
+  },
+  {
+   "id": 23,
+   "labels": [
+    "Evidence"
+   ],
+   "properties": {
+    "id": "E3",
+    "kind": "photo",
+    "label": "kuva",
+    "t": "2026-11-27T23:10:00Z",
+    "text": "Make pukee punaisen huivin Jeren kaulaan: 'harjoittelijan kunniamerkki'."
+   }
+  },
+  {
+   "id": 24,
+   "labels": [
+    "Evidence"
+   ],
+   "properties": {
+    "id": "E4",
+    "kind": "receipt",
+    "label": "kuitti",
+    "t": "2026-11-28T00:20:00Z",
+    "text": "14 x jättiglögi ja piparit koko porukalle, maksettu Maken yrityskortilla."
+   }
+  },
+  {
+   "id": 25,
+   "labels": [
+    "Evidence"
+   ],
+   "properties": {
+    "id": "E5",
+    "kind": "video",
+    "label": "video",
+    "t": "2026-11-28T00:45:00Z",
+    "text": "Jere sitoo huivin mikkitelineeseen power-balladin kertosäkeessä. Riikka laulaa taustoja."
+   }
+  },
+  {
+   "id": 26,
+   "labels": [
+    "Evidence"
+   ],
+   "properties": {
+    "id": "E6",
+    "kind": "photo",
+    "label": "kuva",
+    "t": "2026-11-28T01:30:00Z",
+    "text": "Riikka ja Pekka kilistävät glögimukeja, kello näkyy taustalla."
+   }
+  },
+  {
+   "id": 27,
+   "labels": [
+    "Evidence"
+   ],
+   "properties": {
+    "id": "E12",
+    "kind": "access_log",
+    "label": "kulunvalvonta",
+    "t": "2026-11-28T01:38:00Z",
+    "text": "Kulunvalvonta: Riikan ja Pekan kulkukortit, ulko-ovi 01.38. 'Jatkojen jatkot' toimiston saunassa."
+   }
+  },
+  {
+   "id": 28,
+   "labels": [
+    "Evidence"
+   ],
+   "properties": {
+    "id": "E13",
+    "kind": "fire_report",
+    "label": "palokunta",
+    "t": "2026-11-28T01:52:00Z",
+    "text": "Palokunnan käyntiraportti: automaattinen paloilmoitus, syy grillimakkara kiukaalla. Paikalla kaksi saunatossuista työntekijää, jotka tarjosivat miehistölle makkaraa."
+   }
+  },
+  {
+   "id": 29,
+   "labels": [
+    "Evidence"
+   ],
+   "properties": {
+    "id": "E7",
+    "kind": "taxi",
+    "label": "taksikuitti",
+    "t": "2026-11-28T02:14:00Z",
+    "text": "Taksi toimistolta kotiin, kuitti Riikan kuluraportissa selitteellä 'asiakastapaaminen'."
+   }
+  },
+  {
+   "id": 30,
+   "labels": [
+    "Evidence"
+   ],
+   "properties": {
+    "id": "E8",
+    "kind": "receipt",
+    "label": "kuitti",
+    "t": "2026-11-28T02:35:00Z",
+    "text": "2 x Kuninkaan erikoinen. Make lainaa takkinsa Onnille: 'pidä sä, mulla on lämmin'."
+   }
+  },
+  {
+   "id": 31,
+   "labels": [
+    "Evidence"
+   ],
+   "properties": {
+    "id": "E14",
+    "kind": "taxi",
+    "label": "taksikuitti",
+    "t": "2026-11-28T02:50:00Z",
+    "text": "Taksi nakkikioskilta kotiin. Kuljettajan merkintä: asiakkaalla ei takkia, ulkona −6 °C."
+   }
+  },
+  {
+   "id": 32,
+   "labels": [
+    "Evidence"
+   ],
+   "properties": {
+    "id": "E15",
+    "kind": "access_log",
+    "label": "kulunvalvonta",
+    "t": "2026-11-28T04:47:00Z",
+    "text": "Jeren kulkukortti 04.47. Siivooja löysi hänet lauantaiaamuna nukkumasta neuvotteluhuone Innovaation sohvalta."
+   }
+  },
+  {
+   "id": 33,
+   "labels": [
+    "Evidence"
+   ],
+   "properties": {
+    "id": "E9",
+    "kind": "post",
+    "label": "julkaisu",
+    "t": "2026-11-29T11:02:00Z",
+    "text": "Laulava Lohi Instagramissa: 'Mikkitelineestä löytyi punainen villahuivi. Omistaja saa hakea!'"
+   }
+  },
+  {
+   "id": 34,
+   "labels": [
+    "Message"
+   ],
+   "properties": {
+    "channel": "sähköposti",
+    "id": "M1",
+    "t": "2026-11-13T09:12:00Z",
+    "text": "Pikkujoulubudjetissa on rivi 'vapaamuotoista ohjelmaa'. Toivon, että tänä vuonna joku vihdoin laulaa."
+   }
+  },
+  {
+   "id": 35,
+   "labels": [
+    "Message"
+   ],
+   "properties": {
+    "channel": "Slack #yleinen",
+    "id": "M2",
+    "t": "2026-11-20T14:03:00Z",
+    "text": "Varasin varmuuden vuoksi Laulavasta Lohesta karaokehuoneen klo 23–03 😇"
+   }
+  },
+  {
+   "id": 36,
+   "labels": [
+    "Message"
+   ],
+   "properties": {
+    "channel": "WhatsApp",
+    "id": "M3",
+    "t": "2026-11-27T22:31:00Z",
+    "text": "kuka lähtee karaokeen??"
+   }
+  },
+  {
+   "id": 37,
+   "labels": [
+    "Message"
+   ],
+   "properties": {
+    "channel": "WhatsApp",
+    "id": "M4",
+    "t": "2026-11-27T22:40:00Z",
+    "text": "JATKOT LOHESSA 🐟🎤"
+   }
+  },
+  {
+   "id": 38,
+   "labels": [
+    "Message"
+   ],
+   "properties": {
+    "channel": "WhatsApp",
+    "id": "M5",
+    "t": "2026-11-27T22:41:00Z",
+    "text": "Mä tarjoan ekat glögit"
+   }
+  },
+  {
+   "id": 39,
+   "labels": [
+    "Message"
+   ],
+   "properties": {
+    "channel": "Slack #koko-firma",
+    "id": "Y1",
+    "t": "2026-11-28T03:12:00Z",
+    "text": "MÄ RAKASTAN TEITÄ KAIKKIA ❤️❤️ ens vuonna palkankorotus kaikille!!! t. Make"
+   }
+  },
+  {
+   "id": 40,
+   "labels": [
+    "Message"
+   ],
+   "properties": {
+    "channel": "WhatsApp",
+    "id": "S1",
+    "t": "2026-11-29T09:14:00Z",
+    "text": "Onko kukaan nähnyt mun punaista huivia? 🧣"
+   }
+  },
+  {
+   "id": 41,
+   "labels": [
+    "Message"
+   ],
+   "properties": {
+    "channel": "WhatsApp",
+    "id": "S2",
+    "t": "2026-11-29T09:20:00Z",
+    "text": "En ollut edes jatkoilla, lähdin heti ruoan jälkeen."
+   }
+  },
+  {
+   "id": 42,
+   "labels": [
+    "Message"
+   ],
+   "properties": {
+    "channel": "WhatsApp",
+    "id": "S3",
+    "t": "2026-11-29T09:22:00Z",
+    "text": "Sama, mä olin kotona jo yhdeltätoista."
+   }
+  },
+  {
+   "id": 43,
+   "labels": [
+    "Message"
+   ],
+   "properties": {
+    "channel": "WhatsApp",
+    "id": "S4",
+    "t": "2026-11-29T09:25:00Z",
+    "text": "Mä lähdin kotiin yhdeltätoista 🙋‍♀️"
+   }
+  },
+  {
+   "id": 44,
+   "labels": [
+    "Message"
+   ],
+   "properties": {
+    "channel": "WhatsApp",
+    "id": "S5",
+    "t": "2026-11-29T09:31:00Z",
+    "text": "Kenen takki tää on? Taskussa on 14 glögin kuitti."
+   }
+  },
+  {
+   "id": 45,
+   "labels": [
+    "Message"
+   ],
+   "properties": {
+    "channel": "WhatsApp",
+    "id": "S6",
+    "t": "2026-11-29T09:40:00Z",
+    "text": "Kenen idea ne jatkot edes oli 😅 Jeren?"
+   }
+  },
+  {
+   "id": 46,
+   "labels": [
+    "Message"
+   ],
+   "properties": {
+    "channel": "WhatsApp",
+    "id": "S7",
+    "t": "2026-11-29T09:42:00Z",
+    "text": "Ei mun! Pekka oli varannut jo huoneen."
+   }
+  },
+  {
+   "id": 47,
+   "labels": [
+    "Message"
+   ],
+   "properties": {
+    "channel": "WhatsApp",
+    "id": "S10",
+    "t": "2026-11-29T09:44:00Z",
+    "text": "Miksi mun kulkukortti on jäädytetty? 🤔"
+   }
+  },
+  {
+   "id": 48,
+   "labels": [
+    "Message"
+   ],
+   "properties": {
+    "channel": "WhatsApp",
+    "id": "S11",
+    "t": "2026-11-29T09:46:00Z",
+    "text": "Kiinteistöhuolto soitti: palohälytys TOIMISTON SAUNASSA yöllä. Puhutaan maanantaina, Pekka."
+   }
+  },
+  {
+   "id": 49,
+   "labels": [
+    "Message"
+   ],
+   "properties": {
+    "channel": "WhatsApp",
+    "id": "S8",
+    "t": "2026-11-29T09:48:00Z",
+    "text": "KUKA HITTO kirjoitti mun nimissä koko firmalle??? En ole lähettänyt mitään!"
+   }
+  },
+  {
+   "id": 50,
+   "labels": [
+    "Message"
+   ],
+   "properties": {
+    "channel": "WhatsApp",
+    "id": "S9",
+    "t": "2026-11-29T09:50:00Z",
+    "text": "Palkankorotuksista puhutaan maanantaina 🙂"
+   }
+  },
+  {
+   "id": 51,
+   "labels": [
+    "Claim"
+   ],
+   "properties": {
+    "left_at": "2026-11-27T21:30:00Z",
+    "text": "En ollut edes jatkoilla, lähdin heti ruoan jälkeen.",
+    "topic": "went_home"
+   }
+  },
+  {
+   "id": 52,
+   "labels": [
+    "Claim"
+   ],
+   "properties": {
+    "left_at": "2026-11-27T23:00:00Z",
+    "text": "Sama, mä olin kotona jo yhdeltätoista.",
+    "topic": "went_home"
+   }
+  },
+  {
+   "id": 53,
+   "labels": [
+    "Claim"
+   ],
+   "properties": {
+    "left_at": "2026-11-27T23:00:00Z",
+    "text": "Mä lähdin kotiin yhdeltätoista 🙋‍♀️",
+    "topic": "went_home"
+   }
+  }
+ ],
+ "relationships": [
+  {
+   "id": 0,
+   "type": "AT",
+   "start": 19,
+   "end": 9,
+   "properties": {}
+  },
+  {
+   "id": 1,
+   "type": "AT",
+   "start": 20,
+   "end": 9,
+   "properties": {}
+  },
+  {
+   "id": 2,
+   "type": "AT",
+   "start": 21,
+   "end": 8,
+   "properties": {}
+  },
+  {
+   "id": 3,
+   "type": "AT",
+   "start": 22,
+   "end": 8,
+   "properties": {}
+  },
+  {
+   "id": 4,
+   "type": "AT",
+   "start": 23,
+   "end": 10,
+   "properties": {}
+  },
+  {
+   "id": 5,
+   "type": "AT",
+   "start": 24,
+   "end": 10,
+   "properties": {}
+  },
+  {
+   "id": 6,
+   "type": "AT",
+   "start": 25,
+   "end": 11,
+   "properties": {}
+  },
+  {
+   "id": 7,
+   "type": "AT",
+   "start": 26,
+   "end": 10,
+   "properties": {}
+  },
+  {
+   "id": 8,
+   "type": "AT",
+   "start": 27,
+   "end": 14,
+   "properties": {}
+  },
+  {
+   "id": 9,
+   "type": "AT",
+   "start": 28,
+   "end": 15,
+   "properties": {}
+  },
+  {
+   "id": 10,
+   "type": "AT",
+   "start": 29,
+   "end": 14,
+   "properties": {}
+  },
+  {
+   "id": 11,
+   "type": "AT",
+   "start": 30,
+   "end": 13,
+   "properties": {}
+  },
+  {
+   "id": 12,
+   "type": "AT",
+   "start": 31,
+   "end": 13,
+   "properties": {}
+  },
+  {
+   "id": 13,
+   "type": "AT",
+   "start": 32,
+   "end": 14,
+   "properties": {}
+  },
+  {
+   "id": 14,
+   "type": "AT",
+   "start": 33,
+   "end": 12,
+   "properties": {}
+  },
+  {
+   "id": 15,
+   "type": "SHOWS",
+   "start": 19,
+   "end": 0,
+   "properties": {}
+  },
+  {
+   "id": 16,
+   "type": "SHOWS",
+   "start": 20,
+   "end": 1,
+   "properties": {}
+  },
+  {
+   "id": 17,
+   "type": "SHOWS",
+   "start": 21,
+   "end": 0,
+   "properties": {}
+  },
+  {
+   "id": 18,
+   "type": "SHOWS",
+   "start": 21,
+   "end": 4,
+   "properties": {}
+  },
+  {
+   "id": 19,
+   "type": "SHOWS",
+   "start": 21,
+   "end": 7,
+   "properties": {}
+  },
+  {
+   "id": 20,
+   "type": "SHOWS",
+   "start": 22,
+   "end": 4,
+   "properties": {}
+  },
+  {
+   "id": 21,
+   "type": "SHOWS",
+   "start": 23,
+   "end": 1,
+   "properties": {}
+  },
+  {
+   "id": 22,
+   "type": "SHOWS",
+   "start": 23,
+   "end": 3,
+   "properties": {}
+  },
+  {
+   "id": 23,
+   "type": "SHOWS",
+   "start": 23,
+   "end": 6,
+   "properties": {}
+  },
+  {
+   "id": 24,
+   "type": "SHOWS",
+   "start": 24,
+   "end": 1,
+   "properties": {}
+  },
+  {
+   "id": 25,
+   "type": "SHOWS",
+   "start": 25,
+   "end": 3,
+   "properties": {}
+  },
+  {
+   "id": 26,
+   "type": "SHOWS",
+   "start": 25,
+   "end": 2,
+   "properties": {}
+  },
+  {
+   "id": 27,
+   "type": "SHOWS",
+   "start": 26,
+   "end": 2,
+   "properties": {}
+  },
+  {
+   "id": 28,
+   "type": "SHOWS",
+   "start": 26,
+   "end": 5,
+   "properties": {}
+  },
+  {
+   "id": 29,
+   "type": "SHOWS",
+   "start": 27,
+   "end": 2,
+   "properties": {}
+  },
+  {
+   "id": 30,
+   "type": "SHOWS",
+   "start": 27,
+   "end": 5,
+   "properties": {}
+  },
+  {
+   "id": 31,
+   "type": "SHOWS",
+   "start": 28,
+   "end": 2,
+   "properties": {}
+  },
+  {
+   "id": 32,
+   "type": "SHOWS",
+   "start": 28,
+   "end": 5,
+   "properties": {}
+  },
+  {
+   "id": 33,
+   "type": "SHOWS",
+   "start": 29,
+   "end": 2,
+   "properties": {}
+  },
+  {
+   "id": 34,
+   "type": "SHOWS",
+   "start": 30,
+   "end": 7,
+   "properties": {}
+  },
+  {
+   "id": 35,
+   "type": "SHOWS",
+   "start": 30,
+   "end": 1,
+   "properties": {}
+  },
+  {
+   "id": 36,
+   "type": "SHOWS",
+   "start": 31,
+   "end": 1,
+   "properties": {}
+  },
+  {
+   "id": 37,
+   "type": "SHOWS",
+   "start": 32,
+   "end": 3,
+   "properties": {}
+  },
+  {
+   "id": 38,
+   "type": "HANDED",
+   "start": 0,
+   "end": 9,
+   "properties": {
+    "ev": "E1",
+    "item": "scarf",
+    "t": "2026-11-27T18:05:00Z"
+   }
+  },
+  {
+   "id": 39,
+   "type": "HANDED",
+   "start": 9,
+   "end": 1,
+   "properties": {
+    "ev": "E2",
+    "item": "scarf",
+    "t": "2026-11-27T21:40:00Z"
+   }
+  },
+  {
+   "id": 40,
+   "type": "HANDED",
+   "start": 1,
+   "end": 3,
+   "properties": {
+    "ev": "E3",
+    "item": "scarf",
+    "t": "2026-11-27T23:10:00Z"
+   }
+  },
+  {
+   "id": 41,
+   "type": "HANDED",
+   "start": 3,
+   "end": 11,
+   "properties": {
+    "ev": "E5",
+    "item": "scarf",
+    "t": "2026-11-28T00:45:00Z"
+   }
+  },
+  {
+   "id": 42,
+   "type": "HANDED",
+   "start": 11,
+   "end": 12,
+   "properties": {
+    "ev": "E9",
+    "item": "scarf",
+    "t": "2026-11-29T11:02:00Z"
+   }
+  },
+  {
+   "id": 43,
+   "type": "HANDED",
+   "start": 1,
+   "end": 7,
+   "properties": {
+    "ev": "E8",
+    "item": "coat",
+    "t": "2026-11-28T02:35:00Z"
+   }
+  },
+  {
+   "id": 44,
+   "type": "OWNED_BY",
+   "start": 16,
+   "end": 0,
+   "properties": {}
+  },
+  {
+   "id": 45,
+   "type": "OWNED_BY",
+   "start": 17,
+   "end": 1,
+   "properties": {}
+  },
+  {
+   "id": 46,
+   "type": "OWNED_BY",
+   "start": 18,
+   "end": 1,
+   "properties": {}
+  },
+  {
+   "id": 47,
+   "type": "MENTIONS",
+   "start": 19,
+   "end": 16,
+   "properties": {}
+  },
+  {
+   "id": 48,
+   "type": "MENTIONS",
+   "start": 20,
+   "end": 16,
+   "properties": {}
+  },
+  {
+   "id": 49,
+   "type": "MENTIONS",
+   "start": 23,
+   "end": 16,
+   "properties": {}
+  },
+  {
+   "id": 50,
+   "type": "MENTIONS",
+   "start": 25,
+   "end": 16,
+   "properties": {}
+  },
+  {
+   "id": 51,
+   "type": "MENTIONS",
+   "start": 33,
+   "end": 16,
+   "properties": {}
+  },
+  {
+   "id": 52,
+   "type": "MENTIONS",
+   "start": 30,
+   "end": 17,
+   "properties": {}
+  },
+  {
+   "id": 53,
+   "type": "MENTIONS",
+   "start": 31,
+   "end": 17,
+   "properties": {}
+  },
+  {
+   "id": 54,
+   "type": "MENTIONS",
+   "start": 24,
+   "end": 18,
+   "properties": {}
+  },
+  {
+   "id": 55,
+   "type": "IN",
+   "start": 18,
+   "end": 17,
+   "properties": {
+    "note": "sisätasku"
+   }
+  },
+  {
+   "id": 56,
+   "type": "SENT_BY",
+   "start": 34,
+   "end": 0,
+   "properties": {}
+  },
+  {
+   "id": 57,
+   "type": "SENT_BY",
+   "start": 35,
+   "end": 5,
+   "properties": {}
+  },
+  {
+   "id": 58,
+   "type": "SENT_BY",
+   "start": 36,
+   "end": 3,
+   "properties": {}
+  },
+  {
+   "id": 59,
+   "type": "SENT_BY",
+   "start": 37,
+   "end": 6,
+   "properties": {}
+  },
+  {
+   "id": 60,
+   "type": "SENT_BY",
+   "start": 38,
+   "end": 1,
+   "properties": {}
+  },
+  {
+   "id": 61,
+   "type": "SENT_BY",
+   "start": 39,
+   "end": 1,
+   "properties": {}
+  },
+  {
+   "id": 62,
+   "type": "SENT_BY",
+   "start": 40,
+   "end": 0,
+   "properties": {}
+  },
+  {
+   "id": 63,
+   "type": "SENT_BY",
+   "start": 41,
+   "end": 1,
+   "properties": {}
+  },
+  {
+   "id": 64,
+   "type": "SENT_BY",
+   "start": 42,
+   "end": 2,
+   "properties": {}
+  },
+  {
+   "id": 65,
+   "type": "SENT_BY",
+   "start": 43,
+   "end": 4,
+   "properties": {}
+  },
+  {
+   "id": 66,
+   "type": "SENT_BY",
+   "start": 44,
+   "end": 7,
+   "properties": {}
+  },
+  {
+   "id": 67,
+   "type": "SENT_BY",
+   "start": 45,
+   "end": 6,
+   "properties": {}
+  },
+  {
+   "id": 68,
+   "type": "SENT_BY",
+   "start": 46,
+   "end": 3,
+   "properties": {}
+  },
+  {
+   "id": 69,
+   "type": "SENT_BY",
+   "start": 47,
+   "end": 5,
+   "properties": {}
+  },
+  {
+   "id": 70,
+   "type": "SENT_BY",
+   "start": 48,
+   "end": 4,
+   "properties": {}
+  },
+  {
+   "id": 71,
+   "type": "SENT_BY",
+   "start": 49,
+   "end": 1,
+   "properties": {}
+  },
+  {
+   "id": 72,
+   "type": "SENT_BY",
+   "start": 50,
+   "end": 0,
+   "properties": {}
+  },
+  {
+   "id": 73,
+   "type": "REPLY_TO",
+   "start": 37,
+   "end": 36,
+   "properties": {}
+  },
+  {
+   "id": 74,
+   "type": "REPLY_TO",
+   "start": 38,
+   "end": 37,
+   "properties": {}
+  },
+  {
+   "id": 75,
+   "type": "REPLY_TO",
+   "start": 45,
+   "end": 37,
+   "properties": {}
+  },
+  {
+   "id": 76,
+   "type": "REPLY_TO",
+   "start": 46,
+   "end": 45,
+   "properties": {}
+  },
+  {
+   "id": 77,
+   "type": "INSPIRED_BY",
+   "start": 35,
+   "end": 34,
+   "properties": {}
+  },
+  {
+   "id": 78,
+   "type": "INSPIRED_BY",
+   "start": 36,
+   "end": 35,
+   "properties": {}
+  },
+  {
+   "id": 79,
+   "type": "SENT_FROM",
+   "start": 39,
+   "end": 18,
+   "properties": {
+    "app": "Slack"
+   }
+  },
+  {
+   "id": 80,
+   "type": "CLAIMS",
+   "start": 1,
+   "end": 51,
+   "properties": {}
+  },
+  {
+   "id": 81,
+   "type": "IN",
+   "start": 51,
+   "end": 41,
+   "properties": {}
+  },
+  {
+   "id": 82,
+   "type": "CLAIMS",
+   "start": 2,
+   "end": 52,
+   "properties": {}
+  },
+  {
+   "id": 83,
+   "type": "IN",
+   "start": 52,
+   "end": 42,
+   "properties": {}
+  },
+  {
+   "id": 84,
+   "type": "CLAIMS",
+   "start": 4,
+   "end": 53,
+   "properties": {}
+  },
+  {
+   "id": 85,
+   "type": "IN",
+   "start": 53,
+   "end": 43,
+   "properties": {}
+  }
+ ]
+}

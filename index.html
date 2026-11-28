@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pikkujoulu-Rashomon</title>
+<meta name="description" content="A foggy Sunday morning, eight versions of the office party and a missing scarf. The Relate graph database runs in your browser and remembers the night one hop at a time. No data leaves your machine." data-fi-content="Sumuinen sunnuntaiaamu, kahdeksan versiota pikkujouluista ja kadonnut huivi. Relate-graafitietokanta muistelee hyppy kerrallaan suoraan selaimessa: data ei poistu koneeltasi.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap row">
+    <span class="brand">🎄 Pikkujoulu-Rashomon</span>
+    <span class="sub" data-fi="Fiktio Oy · pe 27.11. · kaikki henkilöt ja tapahtumat ovat keksittyjä">Fiktio Ltd · Fri 27 Nov · every person and event is made up</span>
+    <span class="langs"><a href="?lang=en" data-lang="en">EN</a><a href="?lang=fi" data-lang="fi">FI</a></span>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <div>
+      <h1 data-fi="Mitä ihmettä pikkujouluissa tapahtui?">What on earth happened at the office party?</h1>
+      <p class="lede" data-fi="Sunnuntaiaamu, muisti on sumussa ja WhatsApp-ryhmä on täynnä ristiriitaisia tarinoita. Ladataan kaikki kuitit, kuvat ja viestit graafitietokantaan ja muistellaan, hyppy kerrallaan.">It's Sunday morning, memories are foggy, and the group chat is full of stories that don't add up. We load every receipt, photo and message into a graph database and piece the night back together, one hop at a time.</p>
+      <p class="pk" data-fi="">(<i>Pikkujoulut</i> is the Finnish pre-Christmas office party.)</p>
+      <div class="cta">
+        <button id="load" class="btn big" disabled data-fi="Ladataan Relatea…">Starting Relate…</button>
+      </div>
+      <p class="note" data-fi='Ei kirjautumista, ei API-avainta, ei palvelinta. Tietokanta on <a href="https://github.com/relatedb/relate">Relate</a>, käännetty WebAssemblyksi ja ajossa tässä välilehdessä.'>No sign-in, no API key, no server. The database is <a href="https://github.com/relatedb/relate">Relate</a>, compiled to WebAssembly and running inside this tab.</p>
+    </div>
+    <div class="chat" id="sunday"></div>
+  </section>
+
+  <section class="stage" id="stage">
+    <canvas id="snow" aria-hidden="true"></canvas>
+    <svg id="stage-svg" role="img" aria-label="Party graph">
+      <defs>
+        <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+          <feGaussianBlur stdDeviation="5" result="b"/>
+          <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+        </filter>
+        <marker id="arrow" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/>
+        </marker>
+      </defs>
+      <g id="g-edges"></g>
+      <g id="g-nodes"></g>
+      <g id="g-elabels"></g>
+    </svg>
+    <div class="lights" aria-hidden="true"></div>
+    <div id="empty" class="empty"><div data-fi="🌙<br>Kanta on tyhjä.<br><small>Paina <b>Lataa</b> ja katso, kun graafi rakentuu.</small>">🌙<br>The database is empty.<br><small>Press <b>Load</b> and watch the graph build up.</small></div></div>
+
+    <div class="card tasks" id="tasks"></div>
+    <div class="card trail" id="trail" hidden></div>
+    <div class="card nodeinfo" id="nodeinfo" hidden></div>
+    <div class="hopcap" id="hopcap" hidden></div>
+    <div id="tip" class="tip" hidden></div>
+    <div class="legend" id="legend"></div>
+
+    <button class="tick" id="tick" data-open-engine title="Open the engine room: every query" data-fi-title="Avaa konepelti: kaikki kyselyt">
+      <span class="dot" id="dot"></span>
+      <span class="tv" id="tick-ver">Relate</span>
+      <span class="tn" id="tick-n">0 nodes</span>
+      <span class="tnet" id="tick-net">0 network requests</span>
+      <span class="tq"></span><span class="tr"></span>
+      <span class="open" data-fi="Konepelti ↗">Engine room ↗</span>
+    </button>
+  </section>
+
+  <details class="howto">
+    <summary data-fi="Miten tämä toimii?">How does this work?</summary>
+    <div data-fi='<p>Lataus ajaa yksitoista Cypher-lausetta selaimen Relate-kantaan (<code>new RelateDb()</code>, tallennustila <code>:memory:</code>). Graafi piirretään kyselemällä kannasta solmut ja suhteet.</p>
+    <p><b>Muistele kovemmin!</b> ajaa joka painalluksella yhden pienen kyselyn, joka seuraa yhtä suhdetta eteenpäin, esimerkiksi <code>(cur)-[:HANDED]-&gt;(next)</code>. Juuri näin graafikanta toimii: se ei etsi taulukoista, vaan kävelee solmusta naapuriin. <b>Ratkaise kerralla</b> tekee saman yhdellä monihyppyisellä kyselyllä, tyypillisesti muutamassa millisekunnissa.</p>
+    <p>Sama arkkitehtuuri sopii vakavampaan työhön: ristiriitaisten kertomusten yhteensovittamiseen, sisäiseen auditointiin, häiriöiden jälkiselvityksiin ja agentin muistiksi silloin, kun yksikään tavu ei saa lähteä pilveen.</p>'>
+    <p>Loading runs eleven Cypher statements against Relate in your browser (<code>new RelateDb()</code>, storage <code>:memory:</code>). The graph is drawn by querying the nodes and relationships back out of the database.</p>
+    <p>Each press of <b>Remember harder!</b> runs one small query that follows one relationship further, for example <code>(cur)-[:HANDED]-&gt;(next)</code>. That is how a graph database works: it doesn't scan tables, it walks from a node to its neighbours. <b>Let Relate solve it in one query</b> does the same walk as a single multi-hop query, usually in a few milliseconds.</p>
+    <p>The same setup fits serious work: reconciling conflicting accounts, internal audits, incident postmortems, and memory for an AI agent, when not a single byte may leave the machine.</p>
+    </div>
+  </details>
+</main>
+
+<div class="scrim" id="scrim" hidden></div>
+<aside class="engine" id="engine" aria-label="Relate engine room">
+  <div class="eh">
+    <div class="title"><span data-fi="⚙️ Relate-konepelti">⚙️ Relate engine room</span><button class="x" id="engine-close" aria-label="Close">×</button></div>
+    <div class="ver" id="ver" data-fi="käynnistetään WASM…">starting WASM…</div>
+  </div>
+  <div class="meters">
+    <div><b id="m-nodes">–</b><span data-fi="solmua">nodes</span></div>
+    <div><b id="m-rels">–</b><span data-fi="suhdetta">relationships</span></div>
+    <div><b id="m-q">0</b><span data-fi="kyselyä">queries</span></div>
+    <div><b id="m-mem">–</b><span data-fi="WASM-muisti">WASM memory</span></div>
+    <div class="net"><b id="m-net">–</b><span data-fi="verkkopyyntöä latauksen jälkeen">network requests after load</span></div>
+  </div>
+  <div class="log" id="log"></div>
+  <details class="own" id="own">
+    <summary data-fi="Kirjoita oma Cypher-kysely">Write your own Cypher query</summary>
+    <div class="chips" id="chips"></div>
+    <textarea id="cq" spellcheck="false">MATCH (p:Person)<-[:SHOWS]-(e:Evidence)-[:AT]->(pl:Place)
+RETURN p.name AS who, count(e) AS sightings, collect(DISTINCT pl.name) AS places
+ORDER BY sightings DESC</textarea>
+    <button id="runcq" class="btn small" data-fi="Aja kannassa">Run in Relate</button>
+  </details>
+</aside>
+
+<footer class="wrap foot">
+  <p data-fi='Fiktiivinen demo. Relate-graafitietokanta (Apache-2.0) WebAssemblynä. Koodi: <a href="https://github.com/panualaluusua/relate-pikkujoulu-rashomon">GitHub</a>.'>A fictional demo. The Relate graph database (Apache-2.0) as WebAssembly. Code: <a href="https://github.com/panualaluusua/relate-pikkujoulu-rashomon">GitHub</a>.</p>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>

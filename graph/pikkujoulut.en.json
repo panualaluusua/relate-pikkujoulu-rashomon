@@ -1,0 +1,1296 @@
+{
+ "nodes": [
+  {
+   "id": 0,
+   "labels": [
+    "Person"
+   ],
+   "properties": {
+    "icon": "👩‍💼",
+    "key": "Tuula",
+    "name": "Tuula",
+    "role": "CEO"
+   }
+  },
+  {
+   "id": 1,
+   "labels": [
+    "Person"
+   ],
+   "properties": {
+    "icon": "🕺",
+    "key": "Make",
+    "name": "Make",
+    "role": "sales director"
+   }
+  },
+  {
+   "id": 2,
+   "labels": [
+    "Person"
+   ],
+   "properties": {
+    "icon": "📊",
+    "key": "Riikka",
+    "name": "Riikka",
+    "role": "head of finance"
+   }
+  },
+  {
+   "id": 3,
+   "labels": [
+    "Person"
+   ],
+   "properties": {
+    "icon": "🧑‍🎓",
+    "key": "Jere",
+    "name": "Jere",
+    "role": "intern"
+   }
+  },
+  {
+   "id": 4,
+   "labels": [
+    "Person"
+   ],
+   "properties": {
+    "icon": "🙋‍♀️",
+    "key": "Sanna",
+    "name": "Sanna",
+    "role": "HR"
+   }
+  },
+  {
+   "id": 5,
+   "labels": [
+    "Person"
+   ],
+   "properties": {
+    "icon": "🛠️",
+    "key": "Pekka",
+    "name": "Pekka",
+    "role": "IT support"
+   }
+  },
+  {
+   "id": 6,
+   "labels": [
+    "Person"
+   ],
+   "properties": {
+    "icon": "📣",
+    "key": "Lotta",
+    "name": "Lotta",
+    "role": "marketing"
+   }
+  },
+  {
+   "id": 7,
+   "labels": [
+    "Person"
+   ],
+   "properties": {
+    "icon": "👨‍💻",
+    "key": "Onni",
+    "name": "Onni",
+    "role": "developer"
+   }
+  },
+  {
+   "id": 8,
+   "labels": [
+    "Place"
+   ],
+   "properties": {
+    "icon": "🍽️",
+    "key": "restaurant",
+    "kind": "party",
+    "name": "Reindeer & Pepper restaurant"
+   }
+  },
+  {
+   "id": 9,
+   "labels": [
+    "Place"
+   ],
+   "properties": {
+    "icon": "🧥",
+    "key": "cloakroom",
+    "kind": "party",
+    "name": "Restaurant cloakroom"
+   }
+  },
+  {
+   "id": 10,
+   "labels": [
+    "Place"
+   ],
+   "properties": {
+    "icon": "🎤",
+    "key": "karaoke",
+    "kind": "afterparty",
+    "name": "Singing Salmon karaoke bar"
+   }
+  },
+  {
+   "id": 11,
+   "labels": [
+    "Place"
+   ],
+   "properties": {
+    "icon": "🎙️",
+    "key": "micstand",
+    "kind": "afterparty",
+    "name": "Karaoke mic stand"
+   }
+  },
+  {
+   "id": 12,
+   "labels": [
+    "Place"
+   ],
+   "properties": {
+    "icon": "📦",
+    "key": "lostfound",
+    "kind": "afterparty",
+    "name": "Karaoke lost & found box"
+   }
+  },
+  {
+   "id": 13,
+   "labels": [
+    "Place"
+   ],
+   "properties": {
+    "icon": "🌭",
+    "key": "kiosk",
+    "kind": "afterparty",
+    "name": "Night King hot-dog kiosk"
+   }
+  },
+  {
+   "id": 14,
+   "labels": [
+    "Place"
+   ],
+   "properties": {
+    "icon": "🏢",
+    "key": "office",
+    "kind": "afterparty",
+    "name": "Fiktio Ltd office"
+   }
+  },
+  {
+   "id": 15,
+   "labels": [
+    "Place"
+   ],
+   "properties": {
+    "icon": "🧖",
+    "key": "sauna",
+    "kind": "afterparty",
+    "name": "Office sauna"
+   }
+  },
+  {
+   "id": 16,
+   "labels": [
+    "Item"
+   ],
+   "properties": {
+    "icon": "🧣",
+    "key": "scarf",
+    "name": "The CEO's red wool scarf",
+    "owner": "Tuula"
+   }
+  },
+  {
+   "id": 17,
+   "labels": [
+    "Item"
+   ],
+   "properties": {
+    "icon": "🧥",
+    "key": "coat",
+    "name": "Make's black puffer coat",
+    "owner": "Make"
+   }
+  },
+  {
+   "id": 18,
+   "labels": [
+    "Item"
+   ],
+   "properties": {
+    "icon": "📱",
+    "key": "phone",
+    "name": "Make's work phone",
+    "owner": "Make"
+   }
+  },
+  {
+   "id": 19,
+   "labels": [
+    "Evidence"
+   ],
+   "properties": {
+    "id": "E1",
+    "kind": "coat_tag",
+    "label": "cloakroom ticket",
+    "t": "2026-11-27T18:05:00Z",
+    "text": "Cloakroom ticket #47: coat and red scarf."
+   }
+  },
+  {
+   "id": 20,
+   "labels": [
+    "Evidence"
+   ],
+   "properties": {
+    "id": "E2",
+    "kind": "sighting",
+    "label": "sighting",
+    "t": "2026-11-27T21:40:00Z",
+    "text": "Cloakroom attendant: a tall man said 'the CEO asked me to fetch it' and took the red scarf on ticket #47."
+   }
+  },
+  {
+   "id": 21,
+   "labels": [
+    "Evidence"
+   ],
+   "properties": {
+    "id": "E11",
+    "kind": "photo",
+    "label": "photo",
+    "t": "2026-11-27T22:30:00Z",
+    "text": "Dessert. Tuula no longer has her scarf."
+   }
+  },
+  {
+   "id": 22,
+   "labels": [
+    "Evidence"
+   ],
+   "properties": {
+    "id": "E10",
+    "kind": "taxi",
+    "label": "taxi receipt",
+    "t": "2026-11-27T23:05:00Z",
+    "text": "Taxi home from the restaurant at 23:05."
+   }
+  },
+  {
+   "id": 23,
+   "labels": [
+    "Evidence"
+   ],
+   "properties": {
+    "id": "E3",
+    "kind": "photo",
+    "label": "photo",
+    "t": "2026-11-27T23:10:00Z",
+    "text": "Make wraps the red scarf around Jere's neck: 'the intern's medal of honour'."
+   }
+  },
+  {
+   "id": 24,
+   "labels": [
+    "Evidence"
+   ],
+   "properties": {
+    "id": "E4",
+    "kind": "receipt",
+    "label": "receipt",
+    "t": "2026-11-28T00:20:00Z",
+    "text": "14 x jumbo glögi (mulled berry juice) and gingerbread for everyone, paid with Make's company card."
+   }
+  },
+  {
+   "id": 25,
+   "labels": [
+    "Evidence"
+   ],
+   "properties": {
+    "id": "E5",
+    "kind": "video",
+    "label": "video",
+    "t": "2026-11-28T00:45:00Z",
+    "text": "Jere ties the scarf to the mic stand during a power-ballad chorus. Riikka sings backing vocals."
+   }
+  },
+  {
+   "id": 26,
+   "labels": [
+    "Evidence"
+   ],
+   "properties": {
+    "id": "E6",
+    "kind": "photo",
+    "label": "photo",
+    "t": "2026-11-28T01:30:00Z",
+    "text": "Riikka and Pekka clink glögi mugs, the clock visible behind them."
+   }
+  },
+  {
+   "id": 27,
+   "labels": [
+    "Evidence"
+   ],
+   "properties": {
+    "id": "E12",
+    "kind": "access_log",
+    "label": "door access log",
+    "t": "2026-11-28T01:38:00Z",
+    "text": "Door access log: Riikka's and Pekka's badges, front door 01:38. 'After-after-party' in the office sauna."
+   }
+  },
+  {
+   "id": 28,
+   "labels": [
+    "Evidence"
+   ],
+   "properties": {
+    "id": "E13",
+    "kind": "fire_report",
+    "label": "fire brigade report",
+    "t": "2026-11-28T01:52:00Z",
+    "text": "Fire brigade report: automatic fire alarm, cause a grilled sausage on the sauna stove. Two employees in sauna slippers on site, offering the crew sausages."
+   }
+  },
+  {
+   "id": 29,
+   "labels": [
+    "Evidence"
+   ],
+   "properties": {
+    "id": "E7",
+    "kind": "taxi",
+    "label": "taxi receipt",
+    "t": "2026-11-28T02:14:00Z",
+    "text": "Taxi home from the office, filed in Riikka's expense report as 'client meeting'."
+   }
+  },
+  {
+   "id": 30,
+   "labels": [
+    "Evidence"
+   ],
+   "properties": {
+    "id": "E8",
+    "kind": "receipt",
+    "label": "receipt",
+    "t": "2026-11-28T02:35:00Z",
+    "text": "2 x King's Special. Make lends his coat to Onni: 'you keep it, I'm warm'."
+   }
+  },
+  {
+   "id": 31,
+   "labels": [
+    "Evidence"
+   ],
+   "properties": {
+    "id": "E14",
+    "kind": "taxi",
+    "label": "taxi receipt",
+    "t": "2026-11-28T02:50:00Z",
+    "text": "Taxi home from the hot-dog kiosk. Driver's note: customer had no coat, −6 °C outside."
+   }
+  },
+  {
+   "id": 32,
+   "labels": [
+    "Evidence"
+   ],
+   "properties": {
+    "id": "E15",
+    "kind": "access_log",
+    "label": "door access log",
+    "t": "2026-11-28T04:47:00Z",
+    "text": "Jere's badge at 04:47. The cleaner found him on Saturday morning asleep on the sofa of meeting room 'Innovation'."
+   }
+  },
+  {
+   "id": 33,
+   "labels": [
+    "Evidence"
+   ],
+   "properties": {
+    "id": "E9",
+    "kind": "post",
+    "label": "post",
+    "t": "2026-11-29T11:02:00Z",
+    "text": "Singing Salmon on Instagram: 'Found a red wool scarf tied to our mic stand. Owner, come and get it!'"
+   }
+  },
+  {
+   "id": 34,
+   "labels": [
+    "Message"
+   ],
+   "properties": {
+    "channel": "email",
+    "id": "M1",
+    "t": "2026-11-13T09:12:00Z",
+    "text": "The party budget has a line for 'free-form programme'. I hope this year someone finally sings."
+   }
+  },
+  {
+   "id": 35,
+   "labels": [
+    "Message"
+   ],
+   "properties": {
+    "channel": "Slack #general",
+    "id": "M2",
+    "t": "2026-11-20T14:03:00Z",
+    "text": "Booked a karaoke room at the Singing Salmon for 23–03, just in case 😇"
+   }
+  },
+  {
+   "id": 36,
+   "labels": [
+    "Message"
+   ],
+   "properties": {
+    "channel": "WhatsApp",
+    "id": "M3",
+    "t": "2026-11-27T22:31:00Z",
+    "text": "who's up for karaoke??"
+   }
+  },
+  {
+   "id": 37,
+   "labels": [
+    "Message"
+   ],
+   "properties": {
+    "channel": "WhatsApp",
+    "id": "M4",
+    "t": "2026-11-27T22:40:00Z",
+    "text": "AFTER-PARTY AT THE SALMON 🐟🎤"
+   }
+  },
+  {
+   "id": 38,
+   "labels": [
+    "Message"
+   ],
+   "properties": {
+    "channel": "WhatsApp",
+    "id": "M5",
+    "t": "2026-11-27T22:41:00Z",
+    "text": "First round of glögi is on me"
+   }
+  },
+  {
+   "id": 39,
+   "labels": [
+    "Message"
+   ],
+   "properties": {
+    "channel": "Slack #all-company",
+    "id": "Y1",
+    "t": "2026-11-28T03:12:00Z",
+    "text": "I LOVE YOU ALL ❤️❤️ pay rise for everyone next year!!! – Make"
+   }
+  },
+  {
+   "id": 40,
+   "labels": [
+    "Message"
+   ],
+   "properties": {
+    "channel": "WhatsApp",
+    "id": "S1",
+    "t": "2026-11-29T09:14:00Z",
+    "text": "Has anyone seen my red scarf? 🧣"
+   }
+  },
+  {
+   "id": 41,
+   "labels": [
+    "Message"
+   ],
+   "properties": {
+    "channel": "WhatsApp",
+    "id": "S2",
+    "t": "2026-11-29T09:20:00Z",
+    "text": "I wasn't even at the after-party, I left right after dinner."
+   }
+  },
+  {
+   "id": 42,
+   "labels": [
+    "Message"
+   ],
+   "properties": {
+    "channel": "WhatsApp",
+    "id": "S3",
+    "t": "2026-11-29T09:22:00Z",
+    "text": "Same, I was home by eleven."
+   }
+  },
+  {
+   "id": 43,
+   "labels": [
+    "Message"
+   ],
+   "properties": {
+    "channel": "WhatsApp",
+    "id": "S4",
+    "t": "2026-11-29T09:25:00Z",
+    "text": "I went home at eleven 🙋‍♀️"
+   }
+  },
+  {
+   "id": 44,
+   "labels": [
+    "Message"
+   ],
+   "properties": {
+    "channel": "WhatsApp",
+    "id": "S5",
+    "t": "2026-11-29T09:31:00Z",
+    "text": "Whose coat is this? There's a receipt for 14 glögis in the pocket."
+   }
+  },
+  {
+   "id": 45,
+   "labels": [
+    "Message"
+   ],
+   "properties": {
+    "channel": "WhatsApp",
+    "id": "S6",
+    "t": "2026-11-29T09:40:00Z",
+    "text": "Whose idea was the after-party anyway 😅 Jere's?"
+   }
+  },
+  {
+   "id": 46,
+   "labels": [
+    "Message"
+   ],
+   "properties": {
+    "channel": "WhatsApp",
+    "id": "S7",
+    "t": "2026-11-29T09:42:00Z",
+    "text": "Not mine! Pekka had already booked the room."
+   }
+  },
+  {
+   "id": 47,
+   "labels": [
+    "Message"
+   ],
+   "properties": {
+    "channel": "WhatsApp",
+    "id": "S10",
+    "t": "2026-11-29T09:44:00Z",
+    "text": "Why has my door badge been frozen? 🤔"
+   }
+  },
+  {
+   "id": 48,
+   "labels": [
+    "Message"
+   ],
+   "properties": {
+    "channel": "WhatsApp",
+    "id": "S11",
+    "t": "2026-11-29T09:46:00Z",
+    "text": "Facilities called: fire alarm IN THE OFFICE SAUNA last night. Let's talk on Monday, Pekka."
+   }
+  },
+  {
+   "id": 49,
+   "labels": [
+    "Message"
+   ],
+   "properties": {
+    "channel": "WhatsApp",
+    "id": "S8",
+    "t": "2026-11-29T09:48:00Z",
+    "text": "WHO on earth posted to the whole company in my name??? I didn't send anything!"
+   }
+  },
+  {
+   "id": 50,
+   "labels": [
+    "Message"
+   ],
+   "properties": {
+    "channel": "WhatsApp",
+    "id": "S9",
+    "t": "2026-11-29T09:50:00Z",
+    "text": "We'll talk about pay rises on Monday 🙂"
+   }
+  },
+  {
+   "id": 51,
+   "labels": [
+    "Claim"
+   ],
+   "properties": {
+    "left_at": "2026-11-27T21:30:00Z",
+    "text": "I wasn't even at the after-party, I left right after dinner.",
+    "topic": "went_home"
+   }
+  },
+  {
+   "id": 52,
+   "labels": [
+    "Claim"
+   ],
+   "properties": {
+    "left_at": "2026-11-27T23:00:00Z",
+    "text": "Same, I was home by eleven.",
+    "topic": "went_home"
+   }
+  },
+  {
+   "id": 53,
+   "labels": [
+    "Claim"
+   ],
+   "properties": {
+    "left_at": "2026-11-27T23:00:00Z",
+    "text": "I went home at eleven 🙋‍♀️",
+    "topic": "went_home"
+   }
+  }
+ ],
+ "relationships": [
+  {
+   "id": 0,
+   "type": "AT",
+   "start": 19,
+   "end": 9,
+   "properties": {}
+  },
+  {
+   "id": 1,
+   "type": "AT",
+   "start": 20,
+   "end": 9,
+   "properties": {}
+  },
+  {
+   "id": 2,
+   "type": "AT",
+   "start": 21,
+   "end": 8,
+   "properties": {}
+  },
+  {
+   "id": 3,
+   "type": "AT",
+   "start": 22,
+   "end": 8,
+   "properties": {}
+  },
+  {
+   "id": 4,
+   "type": "AT",
+   "start": 23,
+   "end": 10,
+   "properties": {}
+  },
+  {
+   "id": 5,
+   "type": "AT",
+   "start": 24,
+   "end": 10,
+   "properties": {}
+  },
+  {
+   "id": 6,
+   "type": "AT",
+   "start": 25,
+   "end": 11,
+   "properties": {}
+  },
+  {
+   "id": 7,
+   "type": "AT",
+   "start": 26,
+   "end": 10,
+   "properties": {}
+  },
+  {
+   "id": 8,
+   "type": "AT",
+   "start": 27,
+   "end": 14,
+   "properties": {}
+  },
+  {
+   "id": 9,
+   "type": "AT",
+   "start": 28,
+   "end": 15,
+   "properties": {}
+  },
+  {
+   "id": 10,
+   "type": "AT",
+   "start": 29,
+   "end": 14,
+   "properties": {}
+  },
+  {
+   "id": 11,
+   "type": "AT",
+   "start": 30,
+   "end": 13,
+   "properties": {}
+  },
+  {
+   "id": 12,
+   "type": "AT",
+   "start": 31,
+   "end": 13,
+   "properties": {}
+  },
+  {
+   "id": 13,
+   "type": "AT",
+   "start": 32,
+   "end": 14,
+   "properties": {}
+  },
+  {
+   "id": 14,
+   "type": "AT",
+   "start": 33,
+   "end": 12,
+   "properties": {}
+  },
+  {
+   "id": 15,
+   "type": "SHOWS",
+   "start": 19,
+   "end": 0,
+   "properties": {}
+  },
+  {
+   "id": 16,
+   "type": "SHOWS",
+   "start": 20,
+   "end": 1,
+   "properties": {}
+  },
+  {
+   "id": 17,
+   "type": "SHOWS",
+   "start": 21,
+   "end": 0,
+   "properties": {}
+  },
+  {
+   "id": 18,
+   "type": "SHOWS",
+   "start": 21,
+   "end": 4,
+   "properties": {}
+  },
+  {
+   "id": 19,
+   "type": "SHOWS",
+   "start": 21,
+   "end": 7,
+   "properties": {}
+  },
+  {
+   "id": 20,
+   "type": "SHOWS",
+   "start": 22,
+   "end": 4,
+   "properties": {}
+  },
+  {
+   "id": 21,
+   "type": "SHOWS",
+   "start": 23,
+   "end": 1,
+   "properties": {}
+  },
+  {
+   "id": 22,
+   "type": "SHOWS",
+   "start": 23,
+   "end": 3,
+   "properties": {}
+  },
+  {
+   "id": 23,
+   "type": "SHOWS",
+   "start": 23,
+   "end": 6,
+   "properties": {}
+  },
+  {
+   "id": 24,
+   "type": "SHOWS",
+   "start": 24,
+   "end": 1,
+   "properties": {}
+  },
+  {
+   "id": 25,
+   "type": "SHOWS",
+   "start": 25,
+   "end": 3,
+   "properties": {}
+  },
+  {
+   "id": 26,
+   "type": "SHOWS",
+   "start": 25,
+   "end": 2,
+   "properties": {}
+  },
+  {
+   "id": 27,
+   "type": "SHOWS",
+   "start": 26,
+   "end": 2,
+   "properties": {}
+  },
+  {
+   "id": 28,
+   "type": "SHOWS",
+   "start": 26,
+   "end": 5,
+   "properties": {}
+  },
+  {
+   "id": 29,
+   "type": "SHOWS",
+   "start": 27,
+   "end": 2,
+   "properties": {}
+  },
+  {
+   "id": 30,
+   "type": "SHOWS",
+   "start": 27,
+   "end": 5,
+   "properties": {}
+  },
+  {
+   "id": 31,
+   "type": "SHOWS",
+   "start": 28,
+   "end": 2,
+   "properties": {}
+  },
+  {
+   "id": 32,
+   "type": "SHOWS",
+   "start": 28,
+   "end": 5,
+   "properties": {}
+  },
+  {
+   "id": 33,
+   "type": "SHOWS",
+   "start": 29,
+   "end": 2,
+   "properties": {}
+  },
+  {
+   "id": 34,
+   "type": "SHOWS",
+   "start": 30,
+   "end": 7,
+   "properties": {}
+  },
+  {
+   "id": 35,
+   "type": "SHOWS",
+   "start": 30,
+   "end": 1,
+   "properties": {}
+  },
+  {
+   "id": 36,
+   "type": "SHOWS",
+   "start": 31,
+   "end": 1,
+   "properties": {}
+  },
+  {
+   "id": 37,
+   "type": "SHOWS",
+   "start": 32,
+   "end": 3,
+   "properties": {}
+  },
+  {
+   "id": 38,
+   "type": "HANDED",
+   "start": 0,
+   "end": 9,
+   "properties": {
+    "ev": "E1",
+    "item": "scarf",
+    "t": "2026-11-27T18:05:00Z"
+   }
+  },
+  {
+   "id": 39,
+   "type": "HANDED",
+   "start": 9,
+   "end": 1,
+   "properties": {
+    "ev": "E2",
+    "item": "scarf",
+    "t": "2026-11-27T21:40:00Z"
+   }
+  },
+  {
+   "id": 40,
+   "type": "HANDED",
+   "start": 1,
+   "end": 3,
+   "properties": {
+    "ev": "E3",
+    "item": "scarf",
+    "t": "2026-11-27T23:10:00Z"
+   }
+  },
+  {
+   "id": 41,
+   "type": "HANDED",
+   "start": 3,
+   "end": 11,
+   "properties": {
+    "ev": "E5",
+    "item": "scarf",
+    "t": "2026-11-28T00:45:00Z"
+   }
+  },
+  {
+   "id": 42,
+   "type": "HANDED",
+   "start": 11,
+   "end": 12,
+   "properties": {
+    "ev": "E9",
+    "item": "scarf",
+    "t": "2026-11-29T11:02:00Z"
+   }
+  },
+  {
+   "id": 43,
+   "type": "HANDED",
+   "start": 1,
+   "end": 7,
+   "properties": {
+    "ev": "E8",
+    "item": "coat",
+    "t": "2026-11-28T02:35:00Z"
+   }
+  },
+  {
+   "id": 44,
+   "type": "OWNED_BY",
+   "start": 16,
+   "end": 0,
+   "properties": {}
+  },
+  {
+   "id": 45,
+   "type": "OWNED_BY",
+   "start": 17,
+   "end": 1,
+   "properties": {}
+  },
+  {
+   "id": 46,
+   "type": "OWNED_BY",
+   "start": 18,
+   "end": 1,
+   "properties": {}
+  },
+  {
+   "id": 47,
+   "type": "MENTIONS",
+   "start": 19,
+   "end": 16,
+   "properties": {}
+  },
+  {
+   "id": 48,
+   "type": "MENTIONS",
+   "start": 20,
+   "end": 16,
+   "properties": {}
+  },
+  {
+   "id": 49,
+   "type": "MENTIONS",
+   "start": 23,
+   "end": 16,
+   "properties": {}
+  },
+  {
+   "id": 50,
+   "type": "MENTIONS",
+   "start": 25,
+   "end": 16,
+   "properties": {}
+  },
+  {
+   "id": 51,
+   "type": "MENTIONS",
+   "start": 33,
+   "end": 16,
+   "properties": {}
+  },
+  {
+   "id": 52,
+   "type": "MENTIONS",
+   "start": 30,
+   "end": 17,
+   "properties": {}
+  },
+  {
+   "id": 53,
+   "type": "MENTIONS",
+   "start": 31,
+   "end": 17,
+   "properties": {}
+  },
+  {
+   "id": 54,
+   "type": "MENTIONS",
+   "start": 24,
+   "end": 18,
+   "properties": {}
+  },
+  {
+   "id": 55,
+   "type": "IN",
+   "start": 18,
+   "end": 17,
+   "properties": {
+    "note": "inside pocket"
+   }
+  },
+  {
+   "id": 56,
+   "type": "SENT_BY",
+   "start": 34,
+   "end": 0,
+   "properties": {}
+  },
+  {
+   "id": 57,
+   "type": "SENT_BY",
+   "start": 35,
+   "end": 5,
+   "properties": {}
+  },
+  {
+   "id": 58,
+   "type": "SENT_BY",
+   "start": 36,
+   "end": 3,
+   "properties": {}
+  },
+  {
+   "id": 59,
+   "type": "SENT_BY",
+   "start": 37,
+   "end": 6,
+   "properties": {}
+  },
+  {
+   "id": 60,
+   "type": "SENT_BY",
+   "start": 38,
+   "end": 1,
+   "properties": {}
+  },
+  {
+   "id": 61,
+   "type": "SENT_BY",
+   "start": 39,
+   "end": 1,
+   "properties": {}
+  },
+  {
+   "id": 62,
+   "type": "SENT_BY",
+   "start": 40,
+   "end": 0,
+   "properties": {}
+  },
+  {
+   "id": 63,
+   "type": "SENT_BY",
+   "start": 41,
+   "end": 1,
+   "properties": {}
+  },
+  {
+   "id": 64,
+   "type": "SENT_BY",
+   "start": 42,
+   "end": 2,
+   "properties": {}
+  },
+  {
+   "id": 65,
+   "type": "SENT_BY",
+   "start": 43,
+   "end": 4,
+   "properties": {}
+  },
+  {
+   "id": 66,
+   "type": "SENT_BY",
+   "start": 44,
+   "end": 7,
+   "properties": {}
+  },
+  {
+   "id": 67,
+   "type": "SENT_BY",
+   "start": 45,
+   "end": 6,
+   "properties": {}
+  },
+  {
+   "id": 68,
+   "type": "SENT_BY",
+   "start": 46,
+   "end": 3,
+   "properties": {}
+  },
+  {
+   "id": 69,
+   "type": "SENT_BY",
+   "start": 47,
+   "end": 5,
+   "properties": {}
+  },
+  {
+   "id": 70,
+   "type": "SENT_BY",
+   "start": 48,
+   "end": 4,
+   "properties": {}
+  },
+  {
+   "id": 71,
+   "type": "SENT_BY",
+   "start": 49,
+   "end": 1,
+   "properties": {}
+  },
+  {
+   "id": 72,
+   "type": "SENT_BY",
+   "start": 50,
+   "end": 0,
+   "properties": {}
+  },
+  {
+   "id": 73,
+   "type": "REPLY_TO",
+   "start": 37,
+   "end": 36,
+   "properties": {}
+  },
+  {
+   "id": 74,
+   "type": "REPLY_TO",
+   "start": 38,
+   "end": 37,
+   "properties": {}
+  },
+  {
+   "id": 75,
+   "type": "REPLY_TO",
+   "start": 45,
+   "end": 37,
+   "properties": {}
+  },
+  {
+   "id": 76,
+   "type": "REPLY_TO",
+   "start": 46,
+   "end": 45,
+   "properties": {}
+  },
+  {
+   "id": 77,
+   "type": "INSPIRED_BY",
+   "start": 35,
+   "end": 34,
+   "properties": {}
+  },
+  {
+   "id": 78,
+   "type": "INSPIRED_BY",
+   "start": 36,
+   "end": 35,
+   "properties": {}
+  },
+  {
+   "id": 79,
+   "type": "SENT_FROM",
+   "start": 39,
+   "end": 18,
+   "properties": {
+    "app": "Slack"
+   }
+  },
+  {
+   "id": 80,
+   "type": "CLAIMS",
+   "start": 1,
+   "end": 51,
+   "properties": {}
+  },
+  {
+   "id": 81,
+   "type": "IN",
+   "start": 51,
+   "end": 41,
+   "properties": {}
+  },
+  {
+   "id": 82,
+   "type": "CLAIMS",
+   "start": 2,
+   "end": 52,
+   "properties": {}
+  },
+  {
+   "id": 83,
+   "type": "IN",
+   "start": 52,
+   "end": 42,
+   "properties": {}
+  },
+  {
+   "id": 84,
+   "type": "CLAIMS",
+   "start": 4,
+   "end": 53,
+   "properties": {}
+  },
+  {
+   "id": 85,
+   "type": "IN",
+   "start": 53,
+   "end": 43,
+   "properties": {}
+  }
+ ]
+}
