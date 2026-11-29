@@ -246,3 +246,44 @@ svg.dim .edge.hl { opacity: 1; stroke: var(--hc); stroke-width: 3.5; stroke-dash
 .langs a.on { opacity: 1; background: rgba(255,255,255,.14); }
 .hero .pk { font-size: 13px; opacity: .7; margin: -6px 0 14px; }
 .hero .pk:empty { display: none; }
+
+/* ---------- phones and narrow tablets ----------
+   The graph stays pinned to the top of the screen while the question cards scroll
+   underneath it, so every "Remember harder!" press is visible on the graph. */
+@media (max-width: 900px) {
+  .stage { overflow: clip; --gh: clamp(260px, 44vh, 420px); }
+  #stage-svg { position: sticky; top: 0; z-index: 3; height: var(--gh);
+    background: radial-gradient(ellipse at 70% 0%, #2a3a7a 0%, transparent 60%), linear-gradient(180deg, var(--night2), var(--night));
+    border-bottom: 1px solid rgba(255,255,255,.12); box-shadow: 0 8px 18px rgba(0,0,0,.35); }
+  #snow, .hopcap, .tip { display: none !important; }
+  .empty { height: var(--gh); z-index: 4; }
+  .lights { z-index: 4; }
+  .card { scroll-margin-top: calc(var(--gh) + 8px); }
+  .stage { scroll-margin-top: 0; }
+  .trail { max-height: calc(100vh - var(--gh) - 24px); max-height: calc(100dvh - var(--gh) - 24px); min-height: 0; }
+  .trail ol { min-height: 60px; }
+  .nodeinfo { max-height: none; }
+}
+@media (max-width: 600px) {
+  .top .row { gap: 4px 10px; align-items: center; }
+  .top .sub { order: 3; flex-basis: 100%; font-size: 12.5px; }
+  h1 { font-size: 27px; }
+  .hero { gap: 14px; padding-top: 8px; }
+  .lede { font-size: 16px; }
+  .chat { max-height: 190px; }
+  .btn.big { width: 100%; }
+  .stage { border-radius: 14px; margin: 0 -8px; }
+  .node .lbl { font-size: 10.5px; }
+  /* Only people are captioned until a query lights something up. */
+  .node:not(.t-Person):not(.hl) .lbl { display: none; }
+  svg.dim .node:not(.hl) .lbl { display: none; }
+  .card { margin: 8px 8px 0; }
+  .tasks { padding: 8px; gap: 5px; }
+  .task { padding: 9px 10px; font-size: 15px; min-height: 44px; }
+  .agentbtn { min-height: 44px; font-size: 15px; }
+  .btn.think { font-size: 19px; padding: 14px; }
+  .linkbtn { font-size: 14px; padding: 6px 0; }
+  .st { font-size: 14.5px; }
+  .tick { font-size: 12px; }
+  .engine { width: 100vw; }
+}

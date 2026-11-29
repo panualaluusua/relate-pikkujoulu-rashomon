@@ -182,6 +182,11 @@ const STYLE = {
   Person: { c: "#4fd1c5", r: 26 }, Place: { c: "#9f7aea", r: 21 }, Item: { c: "#ff5a5f", r: 22 },
   Evidence: { c: "#f6ad55", r: 13 }, Message: { c: "#9ae66e", r: 11 }, Claim: { c: "#cbd5e0", r: 12 },
 };
+// Phones: smaller discs, only people captioned until something lights up.
+const PHONE = matchMedia("(max-width: 600px)").matches;
+if (PHONE) for (const s of Object.values(STYLE)) s.r = Math.round(s.r * 0.68);
+// Stacked layout (graph pinned on top, cards below): bring a card into view under the graph.
+const reveal = (node) => { if (node && matchMedia("(max-width: 900px)").matches) requestAnimationFrame(() => node.scrollIntoView({ behavior: "smooth", block: "start" })); };
 const NAMES = LANG === "fi" ? { Person: "henkilö", Place: "paikka", Item: "esine", Evidence: "todiste", Message: "viesti", Claim: "väite" }
   : { Person: "person", Place: "place", Item: "item", Evidence: "evidence", Message: "message", Claim: "claim" };
 const ICON = { access_log: "🪪", fire_report: "🚒", receipt: "🧾", taxi: "🚕", photo: "📸", video: "🎥", sighting: "👀", coat_tag: "🎫", post: "📢" };
@@ -262,7 +267,7 @@ function draw(fresh = []) {
     mk("circle", { class: "disc", r: st.r }, inner);
     const ic = mk("text", { class: "ico", "font-size": Math.round(st.r * 1.05), dy: "0.36em" }, inner);
     ic.textContent = iconFor(a.nodeType, a.props);
-    const lb = mk("text", { class: "lbl", y: st.r + 15 }, inner);
+    const lb = mk("text", { class: "lbl", y: st.r + (PHONE ? 11 : 15) }, inner);
     lb.textContent = labelFor(a.nodeType, a.props);
     g.addEventListener("click", (ev) => { ev.stopPropagation(); inspect(k); });
     g.addEventListener("mouseenter", () => tip(k));
@@ -287,18 +292,26 @@ function relayout() {
   const sv = $("#stage-svg");
   W = sv.clientWidth; H = sv.clientHeight;
   $("#stage-svg").setAttribute("viewBox", `0 0 ${W} ${H}`);
+  vbAnim++; vbNow = null;
   forceAtlas2.assign(graph, { iterations: 150, settings: { gravity: 0.8, scalingRatio: 30, slowDown: 4, barnesHutOptimize: false, adjustSizes: false } });
+  // Turn the layout so its long axis runs along the stage's long side; fills phone screens too.
+  let mx = 0, my = 0, n = graph.order;
+  graph.forEachNode((k, a) => { mx += a.x / n; my += a.y / n; });
+  let sxx = 0, syy = 0, sxy = 0;
+  graph.forEachNode((k, a) => { const dx = a.x - mx, dy = a.y - my; sxx += dx * dx; syy += dy * dy; sxy += dx * dy; });
+  const ang = 0.5 * Math.atan2(2 * sxy, sxx - syy) - (W >= H ? 0 : Math.PI / 2), ca = Math.cos(-ang), sa = Math.sin(-ang);
+  graph.forEachNode((k, a) => { const dx = a.x - mx, dy = a.y - my; graph.mergeNodeAttributes(k, { x: dx * ca - dy * sa, y: dx * sa + dy * ca }); });
   let x0 = Infinity, x1 = -Infinity, y0 = Infinity, y1 = -Infinity;
   graph.forEachNode((k, a) => { x0 = Math.min(x0, a.x); x1 = Math.max(x1, a.x); y0 = Math.min(y0, a.y); y1 = Math.max(y1, a.y); });
-  const wide = W > 900, padL = wide ? 400 : 40, padR = wide ? 130 : 40, padTop = wide ? 70 : 40, padBot = wide ? 80 : 40;
+  const wide = W > 900, padL = wide ? 400 : PHONE ? 26 : 40, padR = wide ? 130 : PHONE ? 26 : 40, padTop = wide ? 70 : PHONE ? 24 : 40, padBot = wide ? 80 : PHONE ? 24 : 40;
   const sx = (W - padL - padR) / Math.max(1, x1 - x0), sy = (H - padTop - padBot) / Math.max(1, y1 - y0);
   const target = {};
-  graph.forEachNode((k, a) => (target[k] = { x: padL + (a.x - x0) * sx, y: padTop + (a.y - y0) * sy, r: STYLE[a.nodeType]?.r || 10, w: SMALL.has(a.nodeType) ? 0 : labelFor(a.nodeType, a.props).length * 7 }));
+  graph.forEachNode((k, a) => (target[k] = { x: padL + (a.x - x0) * sx, y: padTop + (a.y - y0) * sy, r: STYLE[a.nodeType]?.r || 10, w: (PHONE ? a.nodeType !== "Person" : SMALL.has(a.nodeType)) ? 0 : labelFor(a.nodeType, a.props).length * (PHONE ? 6 : 7) }));
   const keys = Object.keys(target);
   for (let it = 0; it < 80; it++) {
     for (let i = 0; i < keys.length; i++) for (let j = i + 1; j < keys.length; j++) {
       const a = target[keys[i]], b = target[keys[j]];
-      const dx = b.x - a.x, dy = b.y - a.y, d = Math.hypot(dx, dy) || 0.01, min = a.r + b.r + 26;
+      const dx = b.x - a.x, dy = b.y - a.y, d = Math.hypot(dx, dy) || 0.01, min = a.r + b.r + (PHONE ? 10 : 26);
       if (d < min) { const m = (min - d) / 2, ux = dx / d, uy = dy / d; a.x -= ux * m; a.y -= uy * m; b.x += ux * m; b.y += uy * m; }
     }
     for (let i = 0; i < keys.length; i++) for (let j = i + 1; j < keys.length; j++) {
@@ -397,6 +410,32 @@ function paint(colors, relIds, edgeColor = GOLD, stages = null) {
   }
   svg.classList.add("dim");
   hl = { colors, edges };
+  focusOn(colors.keys());
+}
+
+// Phones: zoom the view onto whatever the last query lit up, so labels stay readable.
+let vbNow = null, vbAnim = 0;
+function focusOn(keys) {
+  if (!PHONE || !W) return;
+  const pts = [...keys].filter((k) => k.startsWith("n") && px[k]).map((k) => px[k]);
+  let to = [0, 0, W, H];
+  if (pts.length) {
+    const pad = 46, padX = 72, xs = pts.map((p) => p.x), ys = pts.map((p) => p.y);
+    const bx0 = Math.min(...xs) - padX, bx1 = Math.max(...xs) + padX, by0 = Math.min(...ys) - pad, by1 = Math.max(...ys) + pad + 10;
+    const s = Math.min(1, Math.max(0.5, (bx1 - bx0) / W, (by1 - by0) / H));
+    const w = W * s, h = H * s, cx = (bx0 + bx1) / 2, cy = (by0 + by1) / 2;
+    to = [Math.max(0, Math.min(W - w, cx - w / 2)), Math.max(0, Math.min(H - h, cy - h / 2)), w, h];
+  }
+  const from = vbNow || [0, 0, W, H], id = ++vbAnim, t0 = performance.now();
+  const svg = $("#stage-svg");
+  const step = (now) => {
+    if (id !== vbAnim) return;
+    const f = Math.min(1, (now - t0) / 600), e = 1 - Math.pow(1 - f, 3);
+    vbNow = from.map((v, i) => v + (to[i] - v) * e);
+    svg.setAttribute("viewBox", vbNow.map((v) => v.toFixed(1)).join(" "));
+    if (f < 1) requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
 }
 function clearPaint() {
   if (typeof lit !== "undefined") lit.clear();
@@ -404,6 +443,7 @@ function clearPaint() {
   for (const g of Object.values(el)) { g.style.setProperty("--d", "0ms"); g.classList.remove("hl"); }
   for (const E of Object.values(eel)) { E.path.style.setProperty("--d", "0ms"); E.label.style.setProperty("--d", "0ms"); E.path.classList.remove("hl"); E.path.removeAttribute("marker-end"); E.label.classList.remove("hl"); }
   hl = null;
+  focusOn([]);
 }
 
 const GOLD = "#ffd166", RED = "#ff4d5e", GREEN = "#3ddc84", ORANGE = "#ff9f43";
@@ -567,7 +607,7 @@ function light(colors, rels = []) {
     E.label.style.setProperty("--d", "0ms");
     if (rels.includes(k)) E.label.classList.add("hl");
     E.path.parentNode.appendChild(E.path);
-  }
+  }  focusOn(lit.keys());
 }
 
 // A glowing "query cursor" that travels along a relationship: what Relate just walked.
@@ -806,6 +846,7 @@ function openTask(id) {
   addStep({ cls: "intro", html: `${FOG} ${s.html}` });
   light(s.colors);
   renderTasks();
+  reveal(box);
 }
 
 function think() {
@@ -897,6 +938,7 @@ function runAgent() {
     `<p class="proof">${L("Käsikirjoitettu esimerkkiagentti: työkalukutsut ajetaan oikeasti tämän välilehden Relateen, sanamuodot on kirjoitettu valmiiksi. Oikea LLM-agentti saa samat työkalut",
       "A scripted example agent: the tool calls really run against Relate in this tab, the wording is pre-written (no LLM, no API key). A real LLM agent gets the same tools")} (<code>get_schema</code>, <code>read_cypher</code>) ${L("Relaten MCP-palvelimelta.", "from Relate's MCP server.")} <button class="linkbtn" data-open>${L("näytä kyselyt", "show queries")}</button></p>`;
   box.querySelector(".x").onclick = () => { agentRun++; trailTimer.forEach(clearTimeout); box.hidden = true; clearPaint(); };
+  reveal(box);
   box.querySelector("[data-open]").onclick = openEngine;
   const found = {};
   AGENT.forEach((a, i) => trailTimer.push(setTimeout(() => {
@@ -937,6 +979,7 @@ function inspect(k) {
   const m = new Map([[k, GOLD]]);
   nb.forEach((x) => m.set(`n${x.m.id}`, ORANGE));
   paint(m, new Set(), GOLD, [[k]]);
+  reveal(box);
 }
 
 function openEngine() { $("#engine").classList.add("open"); $("#scrim").hidden = false; }
@@ -947,6 +990,7 @@ async function load() {
   if (busy) return;
   busy = true;
   $("#load").disabled = true;
+  reveal($("#stage"));
   $("#tick").classList.remove("dead");
   $("#dot").classList.remove("off");
   if (!db) {
